@@ -83,20 +83,6 @@
 </head>
 
 <body class="bg-white text-gray-600 work-sans leading-normal text-base tracking-normal">
-    <% if (files && files.length > 0) { %>
-        <ul>
-            <% files.forEach(file => { %>
-                <li>
-                    <a href="<%= file.webViewLink %>" target="_blank">
-                        <%= file.name %>
-                    </a> 
-                    (<%= file.mimeType %>)
-                </li>
-            <% }); %>
-        </ul>
-    <% } else { %>
-        <p>No files found.</p>
-    <% } %>
     <!--Nav-->
     <nav id="header" class="w-full z-30 top-0 py-3">
         <div class="w-full container bg-white bg-opacity-80 mx-auto flex flex-wrap items-center justify-between mt-0 px-6 py-3 cus-border45" style="max-width:1600px;">
